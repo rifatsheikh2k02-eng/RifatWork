@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a5f3fc" stop-opacity=".35"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="600" height="340" fill="url(#bg)"/>
+<circle cx="520" cy="60" r="90" fill="#a5f3fc" opacity=".25"/><circle cx="70" cy="300" r="70" fill="#0891b2" opacity=".08"/>
+<ellipse cx="300" cy="310" rx="150" ry="12" fill="#0f172a" opacity=".08"/>
+<g transform="translate(200 60)"><rect x="20" y="10" width="170" height="220" rx="8" fill="#fff" stroke="#a5f3fc" stroke-width="3" transform="rotate(6 105 120)"/><rect x="0" y="0" width="170" height="220" rx="8" fill="#fff" stroke="#0891b2" stroke-width="3"/><rect x="20" y="40" width="130" height="6" rx="3" fill="#0891b2" opacity=".55"/><rect x="20" y="64" width="105" height="6" rx="3" fill="#0891b2" opacity=".55"/><rect x="20" y="88" width="80" height="6" rx="3" fill="#0891b2" opacity=".55"/><rect x="20" y="112" width="130" height="6" rx="3" fill="#0891b2" opacity=".55"/><rect x="20" y="136" width="105" height="6" rx="3" fill="#0891b2" opacity=".55"/><rect x="20" y="160" width="80" height="6" rx="3" fill="#0891b2" opacity=".55"/><rect x="20" y="184" width="130" height="6" rx="3" fill="#0891b2" opacity=".55"/><text x="85" y="28" font-family="Arial" font-size="14" font-weight="700" fill="#0891b2" text-anchor="middle">DSA NOTES</text></g>
+</svg>

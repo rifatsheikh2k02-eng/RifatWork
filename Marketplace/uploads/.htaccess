@@ -1,0 +1,8 @@
+# Security: never execute scripts inside the uploads folder
+<FilesMatch "\.(php|phtml|php[0-9]|phar|pl|py|cgi|sh|js|html?)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes -ExecCGI
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>

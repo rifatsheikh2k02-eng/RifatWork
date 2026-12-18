@@ -1,0 +1,9 @@
+# CampusCart - Apache settings for XAMPP
+Options -Indexes
+DirectoryIndex index.php
+
+# Allow product photo uploads up to 2 MB each (4 photos per request)
+<IfModule mod_php.c>
+    php_value upload_max_filesize 4M
+    php_value post_max_size 12M
+</IfModule>

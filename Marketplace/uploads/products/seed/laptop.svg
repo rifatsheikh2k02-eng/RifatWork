@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#94a3b8" stop-opacity=".35"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="600" height="340" fill="url(#bg)"/>
+<circle cx="520" cy="60" r="90" fill="#94a3b8" opacity=".25"/><circle cx="70" cy="300" r="70" fill="#334155" opacity=".08"/>
+<ellipse cx="300" cy="310" rx="150" ry="12" fill="#0f172a" opacity=".08"/>
+<g transform="translate(150 80)"><rect x="40" y="0" width="220" height="140" rx="10" fill="#334155"/><rect x="52" y="12" width="196" height="116" rx="4" fill="#0ea5e9" opacity=".85"/><rect x="52" y="12" width="196" height="116" rx="4" fill="url(#shine)"/><path d="M0 150h300l-18 26H18z" fill="#94a3b8"/><rect x="120" y="152" width="60" height="6" rx="3" fill="#334155"/></g>
+</svg>

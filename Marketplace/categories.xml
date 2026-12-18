@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<marketplace name="CampusCart" generated="2026-12-18T05:31:51+06:00">
+  <categories count="10">
+    <category id="1" status="active">
+      <name>Academic Books</name>
+      <slug>academic-books</slug>
+      <description>Textbooks and reference books for general university courses.</description>
+      <icon>📚</icon>
+      <productCount>1</productCount>
+    </category>
+    <category id="4" status="active">
+      <name>Electronics</name>
+      <slug>electronics</slug>
+      <description>Calculators, headphones, chargers, lamps and other gadgets.</description>
+      <icon>🔌</icon>
+      <productCount>1</productCount>
+    </category>
+    <category id="2" status="active">
+      <name>Engineering Books</name>
+      <slug>engineering-books</slug>
+      <description>Books for EEE, CSE, civil, mechanical and other engineering courses.</description>
+      <icon>📐</icon>
+      <productCount>1</productCount>
+    </category>
+    <category id="5" status="active">
+      <name>Laptops and Accessories</name>
+      <slug>laptops-accessories</slug>
+      <description>Laptops, keyboards, mice, cooling pads and laptop bags.</description>
+      <icon>🖥️</icon>
+      <productCount>2</productCount>
+    </category>
+    <category id="6" status="active">
+      <name>Mobile Phones</name>
+      <slug>mobile-phones</slug>
+      <description>Smartphones, covers, power banks and mobile accessories.</description>
+      <icon>📱</icon>
+      <productCount>1</productCount>
+    </category>
+    <category id="10" status="active">
+      <name>Other Student Essentials</name>
+      <slug>other-student-essentials</slug>
+      <description>Hostel items, bags, bicycles, lamps and everyday essentials.</description>
+      <icon>🎒</icon>
+      <productCount>1</productCount>
+    </category>
+    <category id="3" status="active">
+      <name>Programming Books</name>
+      <slug>programming-books</slug>
+      <description>Guides for programming languages, algorithms and software development.</description>
+      <icon>💻</icon>
+      <productCount>2</productCount>
+    </category>
+    <category id="9" status="active">
+      <name>Sports Equipment</name>
+      <slug>sports-equipment</slug>
+      <description>Cricket, football, badminton gear and fitness accessories.</description>
+      <icon>⚽</icon>
+      <productCount>1</productCount>
+    </category>
+    <category id="8" status="active">
+      <name>Stationery</name>
+      <slug>stationery</slug>
+      <description>Pens, notebooks, drawing tools, files and art supplies.</description>
+      <icon>✏️</icon>
+      <productCount>1</productCount>
+    </category>
+    <category id="7" status="active">
+      <name>Study Materials</name>
+      <slug>study-materials</slug>
+      <description>Lecture notes, lab manuals, question banks and printed handouts.</description>
+      <icon>📝</icon>
+      <productCount>1</productCount>
+    </category>
+  </categories>
+</marketplace>
