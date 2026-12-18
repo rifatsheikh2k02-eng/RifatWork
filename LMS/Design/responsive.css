@@ -1,0 +1,79 @@
+/* =====================================================================
+   EduSphere LMS - responsive layout (tablet and mobile)
+   ===================================================================== */
+
+@media (max-width: 1200px) {
+    .stats-grid.stats-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-3-1, .grid-1-2 { grid-template-columns: minmax(0, 1fr); }
+    .result-numbers { grid-template-columns: repeat(2, minmax(110px, 1fr)); }
+}
+
+@media (max-width: 1024px) {
+    /* Sidebar becomes an off-canvas drawer */
+    .sidebar { transform: translateX(-100%); box-shadow: var(--shadow-lg); }
+    body.sidebar-open .sidebar { transform: none; }
+    body.sidebar-open .sidebar-backdrop { display: block; position: fixed; inset: 0; background: rgba(15, 23, 42, .45); z-index: 45; animation: fadeIn .2s; }
+    body.sidebar-open { overflow: hidden; }
+    .main { margin-left: 0; }
+    .menu-toggle { display: inline-flex; }
+    .topbar { padding: 0 1rem; gap: .6rem; }
+    .content { padding: 1.25rem; }
+    .sticky-actions { margin: 0 -1.25rem -1.25rem; }
+    .quiz-layout { grid-template-columns: minmax(0, 1fr); }
+    .quiz-sidebar { order: -1; }
+    .question-palette { grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); }
+}
+
+@media (max-width: 900px) {
+    .auth-wrapper { grid-template-columns: 1fr; }
+    .auth-hero { padding: 1.5rem; }
+    .auth-hero-body, .auth-hero-foot { display: none; }
+    .grid-2 { grid-template-columns: minmax(0, 1fr); }
+    .topbar-search { display: none; }
+}
+
+@media (max-width: 700px) {
+    body { font-size: 14.5px; }
+    .form-grid { grid-template-columns: minmax(0, 1fr); }
+    .stats-grid, .stats-grid.stats-4 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .75rem; }
+    .stat-card { padding: .9rem; gap: .7rem; flex-direction: column; align-items: flex-start; }
+    .stat-icon { width: 40px; height: 40px; }
+    .stat-value { font-size: 1.35rem; }
+    .topbar-date, .user-chip-name, .user-chip .icon-sm { display: none; }
+    .topbar-title h1 { font-size: 1rem; max-width: 46vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .dropdown-wide { width: calc(100vw - 2rem); right: -3.2rem; }
+    .page-head { align-items: flex-start; }
+    .page-actions { width: 100%; }
+    .welcome-banner { padding: 1.3rem; }
+    .course-hero-inner { padding: 1.3rem; }
+    .course-hero h2 { font-size: 1.4rem; }
+    .table-toolbar .form-control, .filter-bar .form-control { width: 100%; min-width: 0; }
+    .table-toolbar .search-box, .filter-bar .search-box { min-width: 100%; }
+    .table th, .table td { padding: .65rem .7rem; }
+    .card-header { padding: .85rem 1rem; flex-wrap: wrap; }
+    .card-body { padding: 1rem; }
+    .quiz-topbar { flex-wrap: wrap; gap: .8rem; position: static; }
+    .quiz-progress-wrap { order: 3; max-width: none; width: 100%; margin: 0; }
+    .quiz-timer { margin-left: auto; font-size: 1.1rem; }
+    .result-summary { flex-direction: column; text-align: center; padding: 1.25rem; }
+    .result-numbers { grid-template-columns: repeat(2, 1fr); width: 100%; }
+    .grade-form { min-width: 200px; }
+    .announcement-head { flex-wrap: wrap; }
+    .profile-header { flex-direction: column; text-align: center; }
+    .auth-card { padding: 1.4rem; }
+    .demo-grid { grid-template-columns: 1fr; }
+    .bar-row { grid-template-columns: 64px 1fr 30px; }
+    .file-item { flex-wrap: wrap; }
+    .result-row { flex-direction: column; align-items: flex-start; }
+    .result-row .progress-inline { min-width: 0; width: 100%; }
+}
+
+@media (max-width: 420px) {
+    .stats-grid, .stats-grid.stats-4 { grid-template-columns: minmax(0, 1fr); }
+    .course-grid, .quiz-grid { grid-template-columns: minmax(0, 1fr); }
+    .btn-lg { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

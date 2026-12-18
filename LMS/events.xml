@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Academic calendar for EduSphere LMS.
+  Read by Model/EventModel.php (SimpleXML) and served as JSON by ajax/events.php.
+  Admins can add or remove events from Admin > Academic Events, which rewrites this file.
+  Event types: exam, deadline, holiday, seminar, registration, class.
+  Audience: all, students or teachers.
+-->
+<academicCalendar semester="Spring 2027" lastUpdated="2026-12-17T10:00:00+06:00">
+  <event id="1" type="registration">
+    <title>Course Registration Window Closes</title>
+    <date>2026-12-22</date>
+    <time>23:59</time>
+    <location>Online - EduSphere LMS</location>
+    <course></course>
+    <audience>students</audience>
+    <description>Last day to enrol in courses for the Spring 2027 semester. Courses that need approval must be requested before this date.</description>
+  </event>
+  <event id="2" type="holiday">
+    <title>Winter Break</title>
+    <date>2026-12-25</date>
+    <time>00:00</time>
+    <location>Campus closed</location>
+    <course></course>
+    <audience>all</audience>
+    <description>The university is closed from 25 December to 1 January. Online services remain available.</description>
+  </event>
+  <event id="3" type="deadline">
+    <title>Responsive Portfolio Page Due</title>
+    <date>2026-12-24</date>
+    <time>23:59</time>
+    <location>Online submission</location>
+    <course>CSE-310</course>
+    <audience>students</audience>
+    <description>Submit the portfolio assignment through the Assignments page before midnight.</description>
+  </event>
+  <event id="4" type="seminar">
+    <title>Seminar: Secure Web Development</title>
+    <date>2027-01-06</date>
+    <time>14:30</time>
+    <location>Auditorium, Block A</location>
+    <course>CSE-310</course>
+    <audience>all</audience>
+    <description>Guest talk on OWASP Top 10, CSRF and XSS protection in PHP applications.</description>
+  </event>
+  <event id="5" type="class">
+    <title>Spring 2027 Classes Begin</title>
+    <date>2027-01-04</date>
+    <time>08:30</time>
+    <location>All departments</location>
+    <course></course>
+    <audience>all</audience>
+    <description>First day of classes for the Spring 2027 semester.</description>
+  </event>
+  <event id="6" type="exam">
+    <title>Midterm Examinations</title>
+    <date>2027-02-15</date>
+    <time>09:00</time>
+    <location>Examination Halls 1-4</location>
+    <course></course>
+    <audience>all</audience>
+    <description>Midterm examinations run from 15 to 22 February. Check your seat plan on the notice board.</description>
+  </event>
+  <event id="7" type="deadline">
+    <title>Grade Submission Deadline (Midterm)</title>
+    <date>2027-03-01</date>
+    <time>17:00</time>
+    <location>Controller of Examinations Office</location>
+    <course></course>
+    <audience>teachers</audience>
+    <description>Teachers must publish midterm marks in the LMS by 5:00 PM.</description>
+  </event>
+  <event id="8" type="exam">
+    <title>Final Examinations</title>
+    <date>2027-04-20</date>
+    <time>09:00</time>
+    <location>Examination Halls 1-4</location>
+    <course></course>
+    <audience>all</audience>
+    <description>Final examinations for the Spring 2027 semester.</description>
+  </event>
+</academicCalendar>

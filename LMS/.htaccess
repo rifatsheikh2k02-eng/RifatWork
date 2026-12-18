@@ -1,0 +1,13 @@
+# EduSphere LMS - Apache settings (XAMPP)
+Options -Indexes
+DirectoryIndex index.php
+
+# Block access to hidden files and the SQL dump
+<FilesMatch "^\.|\.(sql|md|log|ini)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>

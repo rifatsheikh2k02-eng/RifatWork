@@ -1,0 +1,3 @@
+# Uploaded materials and submissions are served only through index.php
+# (course/download, assignment/download) after an access check.
+Require all denied
