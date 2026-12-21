@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from PixelArt.dinoRun1 by tools/make_icon.py -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#1C3A1E" android:pathData="M62,24h18v3h-18zM59,27h3v3h-3zM80,27h3v3h-3zM59,30h3v3h-3zM83,30h3v3h-3zM59,33h3v3h-3zM83,33h3v3h-3zM59,36h3v3h-3zM83,36h3v3h-3zM59,39h3v3h-3zM83,39h3v3h-3zM59,42h3v3h-3zM74,42h9v3h-9zM71,45h3v3h-3zM71,48h3v3h-3zM74,51h3v3h-3zM26,54h3v3h-3zM47,54h3v3h-3zM71,54h3v3h-3zM77,54h3v3h-3zM26,57h3v3h-3zM41,57h3v3h-3zM71,57h9v3h-9zM29,60h3v3h-3zM71,60h3v3h-3zM32,63h3v3h-3zM71,63h3v3h-3zM35,66h6v3h-6zM68,66h3v3h-3zM41,69h3v3h-3zM65,69h3v3h-3zM44,72h3v3h-3zM53,72h6v3h-6zM65,72h3v3h-3zM44,75h3v3h-3zM53,75h3v3h-3zM59,75h3v3h-3zM68,75h3v3h-3zM44,78h3v3h-3zM50,78h3v3h-3zM62,78h9v3h-9zM44,81h9v3h-9z" />
+    <path android:fillColor="#5DBB46" android:pathData="M62,27h3v3h-3zM71,27h9v3h-9zM62,30h3v3h-3zM71,30h12v3h-12zM62,33h3v3h-3zM71,33h12v3h-12zM62,36h21v3h-21zM62,39h12v3h-12zM62,42h12v3h-12zM59,45h12v3h-12zM59,48h12v3h-12zM53,51h21v3h-21zM29,54h3v3h-3zM50,54h21v3h-21zM74,54h3v3h-3zM29,57h6v3h-6zM44,57h18v3h-18zM68,57h3v3h-3zM32,60h27v3h-27zM35,63h24v3h-24zM41,66h18v3h-18zM44,69h21v3h-21zM47,72h6v3h-6zM59,72h6v3h-6zM47,75h6v3h-6zM62,75h6v3h-6zM47,78h3v3h-3z" />
+    <path android:fillColor="#93DE6E" android:pathData="M65,27h6v3h-6z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M65,30h3v3h-3z" />
+    <path android:fillColor="#141414" android:pathData="M68,30h3v3h-3zM65,33h6v3h-6z" />
+    <path android:fillColor="#E8707A" android:pathData="M74,39h9v3h-9z" />
+    <path android:fillColor="#F58A2A" android:pathData="M56,45h3v3h-3zM53,48h6v3h-6zM29,51h3v3h-3zM47,51h6v3h-6zM32,54h3v3h-3zM41,54h6v3h-6zM35,57h6v3h-6z" />
+    <path android:fillColor="#F3E9A6" android:pathData="M62,57h6v3h-6zM59,60h12v3h-12zM59,63h12v3h-12zM59,66h9v3h-9z" />
+</vector>

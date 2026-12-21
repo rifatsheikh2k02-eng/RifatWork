@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Forest Runner</string>
+    <string name="title">FOREST RUNNER</string>
+    <string name="play">PLAY</string>
+    <string name="best_score">BEST %1$d</string>
+    <string name="score">SCORE %1$d</string>
+    <string name="game_over">GAME OVER</string>
+    <string name="new_best">NEW BEST!</string>
+    <string name="restart">RESTART</string>
+    <string name="main_menu">MAIN MENU</string>
+    <string name="paused">PAUSED</string>
+    <string name="tap_to_resume">Tap to resume</string>
+    <string name="how_to_play">Tap to jump  ·  Swipe down to duck</string>
+</resources>
